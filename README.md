@@ -14,7 +14,6 @@
 * ⚡ Backend Developer using **Java & Spring Boot**
 * 🧠 Strong in **Data Structures, OS, DBMS, OOP**
 * 🚀 Preparing for **Software Developer roles**
-* 🔍 Interested in **System Design & Performance Optimization**
 
 ---
 
